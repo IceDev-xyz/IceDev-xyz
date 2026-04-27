@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Tony 👋
 
-<!--
-**IceDev-xyz/IceDev-xyz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior software engineer based in Vancouver, BC.
 
-Here are some ideas to get you started:
+I lead the platform rebuild at The Shift Network, a 500K-customer e-learning company. 12+ years building digital products end to end across web and mobile.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently working with
+React · React Native · TypeScript · Node.js · MongoDB · AWS
+
+### Side projects
+- [Pambo](https://apps.apple.com/ca/app/pambo-sports-pools-for-fun/id6738461492) — Sports prediction pools
+- [FitBy](https://apps.apple.com/ca/app/fitby-fitness-tracker/id1541213960) — SwiftUI fitness tracker
+- [Distill](link) — YouTube without distractions
+
+### Find me
+🌐 [macias.xyz](https://macias.xyz) · 💼 [LinkedIn](https://linkedin.com/in/macias-xyz)
